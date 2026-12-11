@@ -11,7 +11,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "release": "node scripts/release.mjs",
-    "diagnose": "node scripts/diagnose.mjs"
+    "diagnose": "node scripts/diagnose.mjs",
+    "continue": "node scripts/continue.mjs"
   },
   "dependencies": {
     "vue": "^3.4.21",
